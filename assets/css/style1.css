@@ -1,0 +1,414 @@
+
+
+
+
+body{
+    background-color: bisque;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #181818;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+    height: auto;
+}
+#bloc_page{
+    width: 95%;
+    margin: auto;
+    max-width: 1200px;
+}
+section h1, footer h1, nav a{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+#titre_principal{
+    display: inline-block;
+}
+header h1{
+    font-Family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2.5em;
+    font-weight: normal;
+}
+#logo,header h1{
+    display: inline-block;
+    margin-bottom: 0px;
+}
+header h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.1em;
+    margin-top: 0px;
+    font-weight: normal;
+}
+nav{
+    width: auto;
+}
+
+nav ul{
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 0;
+    margin: 0;
+
+    position: static;
+}
+
+nav li{
+    margin: 0;
+}
+nav a{
+    font-size: 1.3em;
+    color: #181818;
+    padding-bottom: 1px;
+    text-decoration: none;
+  
+}
+nav a:hover{
+     color: #760001;
+     border-bottom: 3px solid brown;
+}
+#banniere_image{
+    width: 100%;
+    margin-top: 15px;
+    min-height: 250px;
+    border-radius: 5px;
+    background: url("../image/image d'un pont (2).jpeg");
+    position: relative;
+    box-shadow: 0px 4px 4px #1c1a19;
+    margin-bottom: 25px;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+article, aside{
+    display: inline-block;
+    vertical-align: top;
+    text-align: justify;
+}
+article{
+    width: 325px;
+    margin-right: 15px;
+    flex:2;
+    min-width: 300px
+}
+.ico_categorie{
+    vertical-align: middle;
+    margin-right: 8px;
+}
+article p{
+    font-size: 0,8em;
+}
+section{
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+aside{
+    width: 250px; /* réduit la largeur */
+    min-height: 350px; /* réduit la hauteur */  
+    background-color: #706b64;
+    color: white;
+
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px #1c1a19;
+
+    position: relative;
+    left: 0;
+
+    box-sizing: border-box;
+   
+}
+#fleche_bulle{
+    position: absolute;
+    top: 100px;
+    left: -5px;
+}
+#photo_zozor{
+    text-align: center;
+    object-fit: cover;
+}
+
+aside img{
+    margin-right: 5px;
+    width: 100px;
+    height: 100px;
+}
+
+footer p, footer ul{
+    font-size: 0.8em;
+}
+footer h1{
+    font-size: 1.1em;
+}
+#tweet, #mes_photos, #mes_amis{
+    display: inline-block;
+    vertical-align: top;
+}
+#tweet{
+    width: 28%;
+}
+#mes_photos{
+    width: 35%;
+}
+#mes_amis{
+    width: 31%;
+    position: relative;
+    left: 270px;
+    min-width: 250px;
+}
+#mes_photo img{
+    border: 1px solid #181818;
+    margin-right: 16px;
+    object-fit: cover;
+
+}
+#mes_amis ul{
+    display: inline-block;
+    vertical-align: top;
+    margin-top:0PX;
+    width: 48%;
+    padding-left: 2px;
+    list-style-image: url('images/ico_liensexterne.png');
+    position: relative;
+    left: -100px;
+}
+#mes_amis a{
+    text-decoration: none;
+    color: #760001;
+}
+#img1{
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+}
+.img4{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+#img5{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+.img6{
+     width: 50PX;
+     height: 50PX;
+     object-fit: cover;
+}
+.img7{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;  
+}
+#img3{
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+    width: 60px;
+    height:40px; 
+}
+.span{
+    border-top: 2px solid rgb(214, 134, 134);
+    border-bottom: 2px solid rgb(203, 133, 133);
+}
+#rom{
+   
+    width: 930px;
+    height: 480px;
+    position: relative;
+    top: -10px;
+}
+#h1 {
+    font-size:24px;
+}
+#mes_amis h1{
+  position: relative;
+  right:110px;
+}
+.bloc {position:relative;
+    left: 15px;
+    top:-15px}
+.li{
+    color:brown;
+    border-bottom:3px solid brown; 
+}
+.h3{
+   color: white;
+   text-align: center;
+}
+.p{
+  font-size:14px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#input{
+    font-size:14px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+#logo{
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+}
+@media screen and (max-width:414px){
+header{
+        flex-direction: column;
+        text-align: center;
+    }
+nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+section{
+        flex-direction: column;
+    }
+article,
+aside{
+        width: 50%;
+    }
+
+footer{
+    width: 100%;
+
+    background: url('image/ico_top.png') no-repeat top center;
+
+    padding: 20px;
+    margin-top: 30px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    box-sizing: border-box;
+}
+#tweet,
+#mes_photos,
+#mes_amis{
+        width: 100%;
+        left: 0;
+        margin-bottom: 20px;
+      
+    }
+#mes_amis ul{
+        width: 100%;
+
+    }
+}
+#titre_principal{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav{
+    width: auto;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    position: static;
+}
+
+nav li{
+    margin: 0;
+}
+#banniere_description{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 40px; /* réduit la hauteur */
+    padding: 8px 15px;
+
+    background-color: rgba(24,24,24,0.8);
+    color: white;
+    font-size: 0.8em;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-sizing: border-box;
+    border-radius: 0 0 5px 5px;
+}
+
+.bouton-rouge{
+    border: 1px solid black;
+    background-color: brown;
+    color: white;
+    text-decoration: none;
+
+    padding: 6px 12px; /* réduit la taille du bouton */
+    border-radius: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+section{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+
+article{
+    flex: 2;
+    min-width: 200px;
+    width: 50%;
+    margin-right: 0;
+}
+
+
+
+#rom{
+    width: 100%;
+    height: auto;
+}
+
+header{
+    background: url('assets/image/image/separateur.png') repeat-x bottom;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 10px;
+}
+nav{
+    width: auto;
+}
+nav ul{
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 0;
+    margin: 0;
+
+    position: static;
+}
+nav li{
+    margin: 0;
+}
